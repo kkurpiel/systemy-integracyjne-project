@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+	<!-- Enum SupplyStatus -->
+	<xs:simpleType name="SupplyStatus">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Buffer"/>
+			<xs:enumeration value="Confirmed"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<!-- SupplyItem -->
+	<xs:complexType name="SupplyItem">
+		<xs:sequence>
+			<xs:element name="Supply-Lp" type="xs:int"/>
+			<xs:element name="SKU" type="xs:string"/>
+			<xs:element name="Quantity" type="xs:int"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<!-- Items -->
+	<xs:complexType name="Items">
+		<xs:sequence>
+			<xs:element name="Item" type="SupplyItem" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<!-- Supply -->
+	<xs:element name="Supply">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Number" type="xs:string"/>
+				<xs:element name="Document-Date" type="xs:date"/>
+				<xs:element name="Supply-Status" type="SupplyStatus"/>
+				<xs:element name="Items" type="Items"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+</xs:schema>

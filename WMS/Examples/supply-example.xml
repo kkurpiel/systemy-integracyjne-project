@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Supply>
+	<Number>SUP-2026-0001</Number>
+	<Document-Date>2026-01-07</Document-Date>
+	<Supply-Status>Received</Supply-Status>
+	<Items>
+		<Item>
+			<Supply-Lp>1</Supply-Lp>
+			<SKU>ABC-123</SKU>
+			<Quantity>50</Quantity>
+		</Item>
+		<Item>
+			<Supply-Lp>2</Supply-Lp>
+			<SKU>XYZ-789</SKU>
+			<Quantity>30</Quantity>
+		</Item>
+	</Items>
+</Supply>

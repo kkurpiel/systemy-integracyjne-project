@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Reservation>
+	<Number>ORD-2026-001</Number>
+	<Sku>ABC-123</Sku>
+	<Quantity>10</Quantity>
+	<Reserved-Quantity>8</Reserved-Quantity>
+</Reservation>
